@@ -113,7 +113,7 @@ UID,Name,StudentID,Major,DateTime
 A1B2C3D4,Alice Smith,2023001,Robotics Engineering,2026-12-01 09:15:22
 ```
 
-![SD Card CSV Output](/attendance.png)
+![SD Card CSV Output](attendance.png)
 ![Firestore Database Screenshot](./screenshots/firestore.png)
 
 ---
