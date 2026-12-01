@@ -120,7 +120,13 @@ A1B2C3D4,Alice Smith,2023001,Robotics Engineering,2026-12-01 09:15:22
 **Objective:** When an unrecognized UID is scanned, activate the buzzer for **3 seconds**, display `"Unknown Card"` on the serial monitor, and prevent any data from being saved to the SD card or sent to Firestore.
 
 ---
+## Demo Video
 
+[Demo Video](https://youtu.be/deqdcUOV0cI)
+
+---
 ## Flowchat
 
 ![Flowchart](flowchart.jpg)
+
+---
