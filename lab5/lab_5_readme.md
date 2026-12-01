@@ -86,13 +86,11 @@ In this lab, you will design and implement a smart RFID-based attendance system 
 
 **Objective:** Initialize the SPI bus and RFID-RC522 module, detect when an RFID card/tag is tapped, and retrieve its unique ID (UID).
 
-
 ---
 
 ### Task 2 - Match UID with Student Database
 
 **Objective:** Compare the scanned UID against a predefined student database dictionary to classify the tag as either a valid student or an unknown card.
-
 
 ---
 
@@ -114,7 +112,6 @@ A1B2C3D4,Alice Smith,2023001,Robotics Engineering,2026-12-01 09:15:22
 ```
 
 ![SD Card CSV Output](attendance.png)
-![Firestore Database Screenshot](./screenshots/firestore.png)
 
 ---
 
@@ -122,6 +119,8 @@ A1B2C3D4,Alice Smith,2023001,Robotics Engineering,2026-12-01 09:15:22
 
 **Objective:** When an unrecognized UID is scanned, activate the buzzer for **3 seconds**, display `"Unknown Card"` on the serial monitor, and prevent any data from being saved to the SD card or sent to Firestore.
 
-![Unknown Card Evidence](./screenshots/unknown_card.jpg)
-
 ---
+
+## Flowchat
+
+![Flowchart](flowchart.jpg)
