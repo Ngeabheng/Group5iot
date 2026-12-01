@@ -86,7 +86,6 @@ In this lab, you will design and implement a smart RFID-based attendance system 
 
 **Objective:** Initialize the SPI bus and RFID-RC522 module, detect when an RFID card/tag is tapped, and retrieve its unique ID (UID).
 
-![Task 1 Evidence](./screenshots/task1.jpg)
 
 ---
 
@@ -94,7 +93,6 @@ In this lab, you will design and implement a smart RFID-based attendance system 
 
 **Objective:** Compare the scanned UID against a predefined student database dictionary to classify the tag as either a valid student or an unknown card.
 
-![Task 2 Evidence](./screenshots/task2.jpg)
 
 ---
 
@@ -115,7 +113,7 @@ UID,Name,StudentID,Major,DateTime
 A1B2C3D4,Alice Smith,2023001,Robotics Engineering,2026-12-01 09:15:22
 ```
 
-![SD Card CSV Output](./screenshots/sd_csv.png)
+![SD Card CSV Output](/attendance.png)
 ![Firestore Database Screenshot](./screenshots/firestore.png)
 
 ---
