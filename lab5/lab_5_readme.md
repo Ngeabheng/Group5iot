@@ -7,7 +7,7 @@
 - Ngeabheng Chan
 
 - Sereyvattanac Na
-- 
+
 ## 1. Overview
 
 In this lab, you will design and implement a smart RFID-based attendance system using an **ESP32** microcontroller and **MicroPython** (via Thonny IDE). The system integrates an **RFID-RC522** module, a **MicroSD Card** module, a **Buzzer**, and **Google Cloud Firestore**. When a user taps an RFID card or tag, the ESP32 reads its Unique Identifier (UID), verifies it against a student database, triggers real-time audio feedback via the buzzer, logs valid attendance records locally to an SD card in CSV format, and syncs the data remotely to Firestore.
