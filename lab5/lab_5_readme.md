@@ -37,8 +37,6 @@ In this lab, you will design and implement a smart RFID-based attendance system 
 - USB cable + laptop with Thonny IDE
 - 2.4 GHz Wi-Fi access (for NTP time sync and Firestore cloud logging)
 
-> **Warning:** The RFID-RC522 module strictly operates at **3.3V**. Applying **5V** to the RFID-RC522 VCC pin will permanently burn the RFID module. Conversely, the MicroSD Card module requires **5V** on its VCC pin for its onboard 3.3V voltage regulator.
-
 ---
 
 ### Pin Connections
